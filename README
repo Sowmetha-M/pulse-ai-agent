@@ -1,0 +1,15 @@
+Module Extraction AI Agent:
+A smart, automated agent designed to crawl product documentation and help centers to extract structured product hierarchies (Modules and Submodules) using Gemini 3 Flash.
+
+Tech Stack:
+1. Frontend: Streamlit (Interactive UI for URL testing)
+2. AI Engine: Google Gemini 3 Flash (State-of-the-art LLM for extraction)
+3. Web Scraper: Custom recursive crawler using BeautifulSoup4 and requests
+4. Data Handling: Python json and os libraries for report generation
+
+Key Features
+1. Automated Hierarchy Inference: Distinguishes between primary product modules and secondary sub-features directly from raw documentation text.
+2. Robust JSON Output: Forces structured AI responses that adhere to the mandatory schema: module, Description, and Submodules.
+3. Smart Cleaning: Includes post-processing logic to extract clean JSON from AI markdown responses.
+4. Self-Healing Error Handling: Manages API quota limits (429 errors) and model deprecation hurdles automatically.
+

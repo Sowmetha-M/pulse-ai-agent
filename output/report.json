@@ -1,0 +1,70 @@
+{
+    "modules": [
+        {
+            "module": "Application Management",
+            "Description": "A module focused on discovering, monitoring, and managing all SaaS applications within an organization, with a specific emphasis on identifying and controlling Shadow IT.",
+            "Submodules": {
+                "Visibility": "Monitors application tracking, spend visibility, and usage analytics to identify over or under-licensed situations.",
+                "Discovery": "Integrates with SSO, financial systems, and direct app connections to map ownership and categorize apps as Managed, Restricted, or Unmanaged.",
+                "Shadow IT Management": "Identifies risks associated with unauthorized applications and provides tools to verify, restrict, or convert unmanaged apps.",
+                "Bulk Update Data": "Enables the modification of application metadata such as App ID, owner, and security status using custom CSV uploads."
+            }
+        },
+        {
+            "module": "User Management",
+            "Description": "A centralized hub for overseeing user information, application usage, and departmental assignments across the organization.",
+            "Submodules": {
+                "User Directory": "Maintains a comprehensive list of users with attributes like designation, department, and status (Active/Inactive), often synced from SSO sources.",
+                "User Overview & Analytics": "Provides detailed insights into individual user behavior, including actively used apps, average monthly spend, and usage percentages.",
+                "User Lifecycle Operations": "Facilitates adding new users, editing attributes, and triggering onboarding or offboarding playbooks.",
+                "Bulk User Editing": "Allows for mass updates to user status, departments, and metadata via CSV uploads or bulk interface actions."
+            }
+        },
+        {
+            "module": "Cost Management & Transactions",
+            "Description": "Tracks SaaS spending by consolidating transactional data from financial integrations or manual uploads.",
+            "Submodules": {
+                "Transaction Mapping": "Categorizes financial data into Recognized (SaaS-related) and Unrecognized transactions based on descriptions.",
+                "Payment Methods": "Manages credit cards and bank accounts used for SaaS payments and provides notifications for upcoming expirations.",
+                "Data Uploads": "Allows users to import transaction data manually using specific CSV formats.",
+                "Archived Transactions": "Provides a repository for non-SaaS or excluded transactions to ensure dashboard data remains accurate."
+            }
+        },
+        {
+            "module": "Workflows & Automations",
+            "Description": "A no-code automation engine designed to streamline IT operations like employee onboarding and offboarding.",
+            "Submodules": {
+                "Onboarding Workflows": "Automates the creation of user accounts, license assignments, and group additions for new employees.",
+                "Playbook Management": "Enables the creation, editing, and reuse of saved workflow templates for consistent IT processes.",
+                "Run Logs & Monitoring": "Tracks the status of all workflow runs (completed, pending, or failed) and manages scheduled tasks."
+            }
+        },
+        {
+            "module": "Access Requests",
+            "Description": "A self-service Identity Governance and Administration (IGA) component that automates how employees request access to applications.",
+            "Submodules": {
+                "Self-Service Request Portal": "Enables employees to browse and request access to authorized applications.",
+                "Approval Workflows": "Defines multi-step rules for automated approvals, rejections, and task assignments based on risk levels.",
+                "Admin Configuration": "Controls application visibility, custom fields, and metadata alignment with internal policies."
+            }
+        },
+        {
+            "module": "Access Reviews",
+            "Description": "An automated certification module designed to maintain audit-readiness by regularly reviewing and remediating user access rights.",
+            "Submodules": {
+                "Certification Management": "Handles the end-to-end administration of the review lifecycle, including app selection and timeline tracking.",
+                "Role-Based Reviewer Assignment": "Configures Primary and Fallback reviewers based on roles like App Owner or Reporting Manager.",
+                "Automated Remediation": "Triggers playbooks to automatically revoke or modify access based on the outcomes of the review.",
+                "Audit Reporting": "Generates timestamped, non-editable PDF certification reports for compliance and security audits."
+            }
+        },
+        {
+            "module": "Integrations & Settings",
+            "Description": "Manages the connectivity between Zluri and external systems as well as global account preferences.",
+            "Submodules": {
+                "Source Integrations": "Connects existing SSO, HRMS, and financial systems (e.g., QuickBooks, NetSuite) to Zluri.",
+                "Account & Organization Settings": "Configures billing, organization details, and user permissions according to organizational preferences."
+            }
+        }
+    ]
+}
